@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Future Us",
+    "slug": "future-us-clean",
+    "scheme": "futureus",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#05060D"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": { "supportsTablet": true },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#05060D"
+      }
+    },
+    "web": { "favicon": "./assets/favicon.png" }
+  }
+}
